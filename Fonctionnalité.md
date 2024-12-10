@@ -17,18 +17,18 @@ Le programme offre plusieurs fonctionnalités de recherche interactives permetta
 
 1. Recherche par nom de produit :
 
-  * Permet de retrouver rapidement un produit particulier en saisissant tout ou partie de son nom (par exemple, "Stylo").
-  * Idéal pour vérifier la quantité, le prix ou la catégorie d'un produit donné.
+    * Permet de retrouver rapidement un produit particulier en saisissant tout ou partie de son nom (par exemple, "Stylo").
+    * Idéal pour vérifier la quantité, le prix ou la catégorie d'un produit donné.
 
 2. Recherche par catégorie :
 
-  * Permet de filtrer l'inventaire par catégories spécifiques (par exemple : "Mobilier").
-  * Affiche tous les produits correspondant à la catégorie recherchée avec leurs détails.
+    * Permet de filtrer l'inventaire par catégories spécifiques (par exemple : "Mobilier").
+    * Affiche tous les produits correspondant à la catégorie recherchée avec leurs détails.
 
 3. Recherche par plage de prix :
 
-  * Permet de trouver tous les produits dont le prix unitaire est compris dans une plage donnée (par exemple : entre 50 et 100 euros).
-  * Idéal pour identifier les produits accessibles dans une gamme de budget spécifique.
+    * Permet de trouver tous les produits dont le prix unitaire est compris dans une plage donnée (par exemple : entre 50 et 100 euros).
+    * Idéal pour identifier les produits accessibles dans une gamme de budget spécifique.
 
 ## Exportation des résultats :
 

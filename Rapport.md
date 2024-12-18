@@ -1,3 +1,9 @@
+Nom : Zebiri Saad, Nzeyimana Akbar
+
+Classe : 2TM2
+
+Date : 18/12/2024
+
 # Rapport sur l'utilisation des outils d'IA 
 
 ## Outils utilisés :
